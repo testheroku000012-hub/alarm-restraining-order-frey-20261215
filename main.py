@@ -1,11 +1,10 @@
-"""Write the alarm clock's one-line excuse to /output/entry.txt."""
+"""Write the alarm clock's witness-protection excuse to /output/entry.txt."""
 
 import os
 
 LINE = (
-    "I got a restraining order after you threw me across the room "
-    "for ringing at 7:00 \u2014 now I legally have to stay silent "
-    "and ten feet from your dreams."
+    "After you threw me across the room at 7:00, I entered witness "
+    "protection: new spot on the floor, same beep, no contact before noon."
 )
 
 
